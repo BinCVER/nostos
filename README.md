@@ -7,11 +7,12 @@
 <p align="center">Guoxi Huang · Aston University</p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/2612.04759">Paper</a> &nbsp;·&nbsp;
-  <a href="https://bincver.github.io/nostos">Project page</a> &nbsp;·&nbsp;
-  <a href="https://huggingface.co/datasets/laputazz/nostos-bench">Nostos-Bench</a> &nbsp;·&nbsp;
-  <a href="https://huggingface.co/datasets/laputazz/nostos-data">Training data</a> &nbsp;·&nbsp;
-  Code and weights: coming soon
+  <a href="https://arxiv.org/abs/2612.04759"><img src="https://img.shields.io/badge/arXiv-2612.04759-b31b1b" alt="arXiv"></a>
+  <a href="https://huggingface.co/papers/2612.04759"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Paper-d4a72c" alt="Hugging Face paper page"></a>
+  <a href="https://bincver.github.io/nostos"><img src="https://img.shields.io/badge/Project-Website-5aa02c" alt="Project page"></a>
+  <img src="https://img.shields.io/badge/Code-Coming%20soon-007ec6" alt="Code: coming soon">
+  <a href="https://huggingface.co/datasets/laputazz/nostos-bench"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Benchmark-e8792e" alt="Nostos-Bench"></a>
+  <a href="https://huggingface.co/datasets/laputazz/nostos-data"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Data-e8792e" alt="Training data"></a>
 </p>
 
 https://github.com/user-attachments/assets/a7fb260f-348f-4c03-9c0e-a4e967fbe13c
