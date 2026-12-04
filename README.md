@@ -2,7 +2,7 @@
   <img src="assets/logo.png" alt="Nostos" width="320">
 </p>
 
-<h3 align="center">Nostos: Towards Place Permanence in Interactive World Generation</h3>
+<h1 align="center">Nostos: Towards Place Permanence in Interactive World Generation</h1>
 
 <p align="center">Guoxi Huang · Aston University</p>
 
