@@ -15,7 +15,11 @@
   <a href="https://huggingface.co/datasets/laputazz/nostos-data"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Data-e8792e" alt="Training data"></a>
 </p>
 
-https://github.com/user-attachments/assets/a7fb260f-348f-4c03-9c0e-a4e967fbe13c
+
+
+https://github.com/user-attachments/assets/be516081-8c7f-4dbe-9f04-27fb47f4808e
+
+
 
 *Leave a place, explore, and come back: the place is still there. Each world starts from a text prompt or a reference
 image and is steered live with key presses; the inset compares the returned view with the first visit (2 min 18 s).*
