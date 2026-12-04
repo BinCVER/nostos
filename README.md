@@ -16,6 +16,8 @@ and keeps the backbone weights, its lifelong KV cache and its text and camera in
 &nbsp;&nbsp;
 <a href="https://bincver.github.io/nostos" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Project%20Page-Nostos-1f3b63" alt="Project page"></a>
 &nbsp;&nbsp;
+<a href="https://huggingface.co/datasets/laputazz/nostos-bench" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Benchmark-Nostos--Bench-ffc107" alt="Nostos-Bench on Hugging Face"></a>
+&nbsp;&nbsp;
 <img src="https://img.shields.io/badge/Code-coming%20soon-lightgrey" alt="Code coming soon">
 
 </div>
@@ -29,7 +31,10 @@ and keeps the backbone weights, its lifelong KV cache and its text and camera in
 
 - 📄 The paper is on [arXiv](https://arxiv.org/abs/2612.04759), and the [project page](https://bincver.github.io/nostos)
   shows the comparison videos.
-- ⏳ **Code, model weights and the revisit benchmark: coming soon.**
+- 📦 The revisit benchmark [Nostos-Bench](https://huggingface.co/datasets/laputazz/nostos-bench) (prompts, camera paths,
+  seeds, generated videos and per-trial scores) and the [training data](https://huggingface.co/datasets/laputazz/nostos-data)
+  are on Hugging Face.
+- ⏳ **Code and model weights: coming soon.**
 
 ## 🎥 Demo
 
