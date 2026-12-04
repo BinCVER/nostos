@@ -374,8 +374,4 @@ h3 { font-size: 1.08rem; line-height: 1.3; margin: 0 0 6px; }
   #wrTabs { grid-template-columns: minmax(0, 1fr); }
 }
 
-.btn.soon {
-  cursor: default; background: transparent; border: 1px dashed rgba(255, 255, 255, 0.24);
-  color: #9aa6ba; font-weight: 550; backdrop-filter: none; -webkit-backdrop-filter: none;
-}
-.btn.soon:hover { transform: none; background: transparent; border-color: rgba(255, 255, 255, 0.24); }
+.btn-ico { width: 1.05em; height: 1.05em; margin-right: 0.45em; flex: none; }
