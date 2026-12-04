@@ -402,8 +402,14 @@
   const wrKeys = (out, back) => ['hold', out, out, out, `${out} / ${back}`, back, back, back];
   const SKY = 'Rider on a winged mount over a coastal bay';
   const HORSE = 'Rider on a forest road';
-  const WR_GROUPS = [['sky', 'Coastal winged mount'], ['horse', 'Woodland horseback rider']];
+  const WR_GROUPS = [['horse', 'Woodland horseback rider'], ['sky', 'Coastal winged mount']];
   const WR = [
+    { id: 'wr_turn110', world: 'horse', short: 'Look away 110°', title: HORSE, deg: 110, kind: 'look', dir: 'cw',
+      path: 'Turn 110° right, then return to start', keys: wrKeys('Right', 'Left') },
+    { id: 'wr_orbit110', world: 'horse', short: 'Orbit 110°', title: HORSE, deg: 110, kind: 'orbit', dir: 'cw',
+      path: 'Orbit 110° around the rider, then return to start', keys: wrKeys('A + Right', 'D + Left') },
+    { id: 'wr_orbit180', world: 'horse', short: 'Orbit 180° to the front', title: HORSE, deg: 180, kind: 'orbit', dir: 'cw',
+      path: 'Orbit 180° to the front, then return to start', keys: wrKeys('A + Right', 'D + Left') },
     { id: 'wr_sky_look110', world: 'sky', short: 'Look away 110°', title: SKY, deg: 110, kind: 'look', dir: 'ccw',
       path: 'Turn 110° left, then return to start', keys: wrKeys('Left', 'Right') },
     { id: 'wr_sky_orbit_l', world: 'sky', short: 'Orbit 110° left', title: SKY, deg: 110, kind: 'orbit', dir: 'cw',
@@ -411,12 +417,6 @@
     { id: 'wr_sky_orbit_r', world: 'sky', short: 'Orbit 110° right', title: SKY, deg: 110, kind: 'orbit', dir: 'ccw',
       path: 'Orbit 110° around the rider the other way, then return to start', keys: wrKeys('D + Left', 'A + Right') },
     { id: 'wr_sky_orbit180', world: 'sky', short: 'Orbit 180° to the front', title: SKY, deg: 180, kind: 'orbit', dir: 'cw',
-      path: 'Orbit 180° to the front, then return to start', keys: wrKeys('A + Right', 'D + Left') },
-    { id: 'wr_turn110', world: 'horse', short: 'Look away 110°', title: HORSE, deg: 110, kind: 'look', dir: 'cw',
-      path: 'Turn 110° right, then return to start', keys: wrKeys('Right', 'Left') },
-    { id: 'wr_orbit110', world: 'horse', short: 'Orbit 110°', title: HORSE, deg: 110, kind: 'orbit', dir: 'cw',
-      path: 'Orbit 110° around the rider, then return to start', keys: wrKeys('A + Right', 'D + Left') },
-    { id: 'wr_orbit180', world: 'horse', short: 'Orbit 180° to the front', title: HORSE, deg: 180, kind: 'orbit', dir: 'cw',
       path: 'Orbit 180° to the front, then return to start', keys: wrKeys('A + Right', 'D + Left') },
   ];
   const wrTabs = $('#wrTabs');
