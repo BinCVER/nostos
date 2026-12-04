@@ -38,9 +38,11 @@ and keeps the backbone weights, its lifelong KV cache and its text and camera in
 
 ## 🎥 Demo
 
-<p align="center">
-  <a href="https://bincver.github.io/nostos/assets/video/nostos_demo.mp4"><img src="assets/demo_poster.jpg" alt="Watch the Nostos demo video" width="800"></a>
-</p>
+
+
+https://github.com/user-attachments/assets/a7fb260f-348f-4c03-9c0e-a4e967fbe13c
+
+[Watch the full-resolution video](https://bincver.github.io/nostos/assets/video/nostos_demo.mp4)
 
 Every clip comes from the paper's experiments: a text prompt or a single reference image starts the world, key presses
 steer the camera away and back, and the inset compares the returned view with the first one. The side-by-side chapter
