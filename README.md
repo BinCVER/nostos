@@ -38,15 +38,14 @@ and keeps the backbone weights, its lifelong KV cache and its text and camera in
 
 ## 🎥 Demo
 
-
-
 https://github.com/user-attachments/assets/a7fb260f-348f-4c03-9c0e-a4e967fbe13c
 
 [Watch the full-resolution video](https://bincver.github.io/nostos/assets/video/nostos_demo.mp4)
 
 Every clip comes from the paper's experiments: a text prompt or a single reference image starts the world, key presses
 steer the camera away and back, and the inset compares the returned view with the first one. The side-by-side chapter
-runs Hy-Nomas and Nostos with the same prompt, seed and key presses (2.5 min, 1080p). More comparison videos are on the
+runs the frozen Hy-Nomas baseline and Nostos with the same prompt, seed and key presses (2 min 18 s; the player above is
+720p, the link opens 1080p). More comparison videos are on the
 [project page](https://bincver.github.io/nostos).
 
 ## Overview
