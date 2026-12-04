@@ -9,7 +9,7 @@
 <meta property="og:description" content="Leave a place, explore freely, and come back—the world is still there.">
 <meta property="og:image" content="assets/img/og.jpg">
 <link rel="icon" type="image/png" href="assets/img/icon.png">
-<link rel="stylesheet" href="styles.css?v=20261204e">
+<link rel="stylesheet" href="styles.css?v=20261204g">
 </head>
 <body>
 
@@ -47,17 +47,17 @@
 
   <div class="hero-stage">
     <div class="row-labels" aria-hidden="true">
-      <span class="rl src">Hy-Nomas</span>
+      <span class="rl src">Baseline</span>
       <span class="rl mem">Nostos</span>
     </div>
-    <div class="hero-reel" id="heroReel" aria-label="Paired video stream: Hy-Nomas above, Nostos below">
+    <div class="hero-reel" id="heroReel" aria-label="Paired video stream: baseline above, Nostos below">
       <div class="reel-track" id="heroReelTrack"></div>
     </div>
   </div>
 
   <div class="hero-bottom wrap wide">
     <div class="reel-legend">
-      <span><i class="dot src"></i>Top: <strong>Hy-Nomas</strong> · drifts on return</span>
+      <span><i class="dot src"></i>Top: <strong>Baseline</strong> · drifts on return</span>
       <span><i class="dot mem"></i>Bottom: <strong class="ours">Nostos</strong> · consistent revisit</span>
     </div>
     <div class="reel-controls">
@@ -91,8 +91,8 @@
         </div>
       </div>
       <div class="video-frame" id="tpFrame">
-        <video id="tpVideo" muted playsinline loop preload="none" aria-label="Hy-Nomas and Nostos comparison"></video>
-        <span class="vlabel vlabel-a">Hy-Nomas</span>
+        <video id="tpVideo" muted playsinline loop preload="none" aria-label="Baseline and Nostos comparison"></video>
+        <span class="vlabel vlabel-a">Baseline</span>
         <span class="vlabel vlabel-b ours">Nostos</span>
       </div>
       <div class="controls">
@@ -127,8 +127,8 @@
         </div>
       </div>
       <div class="video-frame" id="wrFrame">
-        <video id="wrVideo" muted playsinline loop preload="none" aria-label="Hy-Nomas and Nostos from the same reference image"></video>
-        <span class="vlabel vlabel-a">Hy-Nomas</span>
+        <video id="wrVideo" muted playsinline loop preload="none" aria-label="Baseline and Nostos from the same reference image"></video>
+        <span class="vlabel vlabel-a">Baseline</span>
         <span class="vlabel vlabel-b ours">Nostos</span>
       </div>
       <div class="controls">
@@ -146,22 +146,22 @@
     <div class="sec-head">
       <p class="kicker">Dynamic Subjects</p>
       <h2>Remember the place, not the past pose</h2>
-      <p class="sec-sub">Selective memory restores background geometry without copying moving characters or vehicles.</p>
+      <p class="sec-sub">On a second pass the baseline has lost the place. Nostos brings the background back while characters and vehicles keep moving.</p>
     </div>
 
     <div class="world-tabs small" id="copyTabs" role="tablist" aria-label="Dynamic subject comparison worlds"></div>
 
     <div class="viewer">
       <div class="video-frame" id="copyFrame">
-        <video id="copyVideo" muted playsinline loop preload="none" aria-label="Unfiltered memory read next to Nostos"></video>
-        <span class="vlabel vlabel-a">w/o Staticness &amp; Null</span>
+        <video id="copyVideo" muted playsinline loop preload="none" aria-label="Baseline and Nostos comparison"></video>
+        <span class="vlabel vlabel-a">Baseline</span>
         <span class="vlabel vlabel-b ours">Nostos</span>
       </div>
       <div class="controls">
         <button type="button" class="play" id="copyPlay" aria-label="Pause">Pause</button>
         <div class="keystrip" id="copyKeys" aria-label="Segments for dynamic subject comparison"></div>
       </div>
-      <p class="video-note"><code>w/o Staticness &amp; Null</code> disables foreground filtering at inference.</p>
+      <p class="video-note">Same prompt, seed, and keys. Top-right inset on revisit: first-visit frame at the matched pose.</p>
     </div>
   </div>
 </section>
@@ -184,7 +184,7 @@
       </div>
       <div class="video-frame quad" id="fpFrame">
         <video id="fpVideo" muted playsinline loop preload="none" aria-label="Synchronized comparison of online streaming world models"></video>
-        <span class="vlabel q-tl">Hy-Nomas</span>
+        <span class="vlabel q-tl">Baseline</span>
         <span class="vlabel q-tr">Matrix-Game 3.5</span>
         <span class="vlabel q-bl">Memorizon</span>
         <span class="vlabel q-br ours">Nostos</span>
@@ -224,6 +224,6 @@
 <!-- Visitor counter (busuanzi), as on the author's homepage: transparent, visible only when the text is selected. -->
 <div class="visitor-count">Visitors: <span id="busuanzi_value_site_uv">-</span></div>
 
-<script src="app.js?v=20261204e" defer></script>
+<script src="app.js?v=20261204g" defer></script>
 </body>
 </html>

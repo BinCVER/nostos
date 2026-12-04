@@ -48,7 +48,7 @@
     const BASE_SPEED = 30;
     const col = (item, copy) => `
       <figure class="reel-col"${copy ? ' aria-hidden="true"' : ''}>
-        <div class="reel-clip src"><span class="rtag">Hy-Nomas</span>
+        <div class="reel-clip src"><span class="rtag">Baseline</span>
           <video muted loop playsinline preload="none" data-src="assets/video/reel_${item.id}_hy.mp4"></video></div>
         <div class="reel-clip mem"><span class="rtag mem">Nostos</span>
           <video muted loop playsinline preload="none" data-src="assets/video/reel_${item.id}_ours.mp4"></video></div>
@@ -471,7 +471,7 @@
     copyCurrent = w.id;
     $$('.world-tab', copyTabs).forEach((t) => t.setAttribute('aria-selected', String(t.dataset.id === w.id)));
     const o = orient();
-    const t = cp.load(`assets/video/wosn_${w.id}_${o}.mp4`, `assets/video/wosn_${w.id}_${o}.jpg`, o === 'v');
+    const t = cp.load(`assets/video/live_${w.id}_${o}.mp4`, `assets/video/live_${w.id}_${o}.jpg`, o === 'v');
     if (keepTime) copyVideo.addEventListener('loadedmetadata', () => { copyVideo.currentTime = t; }, { once: true });
     const [segs, phases] = keyPhaseBar(w.keys, w.outBack);
     cp.setSegments(segs, phases);
