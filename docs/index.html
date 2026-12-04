@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nostos: Towards Place Permanence in Interactive World Generation</title>
+<meta name="description" content="Nostos brings place permanence to interactive streaming world generation, keeping revisited locations consistent from text or image references.">
+<meta property="og:title" content="Nostos: Towards Place Permanence in Interactive World Generation">
+<meta property="og:description" content="Leave a place, explore freely, and come back—the world is still there.">
+<meta property="og:image" content="assets/img/og.jpg">
+<link rel="icon" type="image/png" href="assets/img/icon.png">
+<link rel="stylesheet" href="styles.css?v=20261204a">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="#top"><img src="assets/img/icon.png" alt="" width="26" height="25"><span>Nostos</span></a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#third-person">Game Worlds</a>
+      <a href="#image-ref">Image Reference</a>
+      <a href="#actors">Live Subjects</a>
+      <a href="#first-person">First-Person</a>
+      <a href="#bibtex">BibTeX</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ Hero: title over a flowing two-row video strip ============ -->
+<section class="hero" id="heroSection">
+  <div class="hero-glow" aria-hidden="true"></div>
+
+  <div class="hero-head wrap wide">
+    <p class="eyebrow">Interactive Streaming World Model</p>
+    <h1><span class="brandname">Nostos</span>: Towards Place Permanence<br class="br-wide"> in Interactive World Generation</h1>
+    <p class="authors"><a href="mailto:g.huang2@aston.ac.uk">Guoxi Huang</a><span class="sep">·</span>Aston University, Birmingham, UK</p>
+    <div class="actions release-links">
+      <a class="btn primary" href="https://arxiv.org/abs/2612.04759">Paper (arXiv)</a>
+      <span class="btn soon" aria-disabled="true">Code · coming soon</span>
+      <span class="btn soon" aria-disabled="true">Model weights · coming soon</span>
+      <a class="btn" href="assets/video/nostos_demo.mp4">▶ Video</a>
+    </div>
+    <p class="tagline">Leave a place, explore freely, and come back—the world is still there.</p>
+    <p class="hero-lead">Prompt a world from text or a reference image and steer the camera live—revisited places stay intact while characters move freely.</p>
+    <div class="actions">
+      <a class="btn primary" href="#third-person">▶ Game Worlds</a>
+      <a class="btn" href="#image-ref">Image Reference</a>
+      <a class="btn" href="#actors">Live Subjects</a>
+      <a class="btn" href="#first-person">First-Person</a>
+      <a class="btn" href="#bibtex">BibTeX</a>
+    </div>
+  </div>
+
+  <div class="hero-stage">
+    <div class="row-labels" aria-hidden="true">
+      <span class="rl src">Hy-Nomas</span>
+      <span class="rl mem">Nostos</span>
+    </div>
+    <div class="hero-reel" id="heroReel" aria-label="Paired video stream: Hy-Nomas above, Nostos below">
+      <div class="reel-track" id="heroReelTrack"></div>
+    </div>
+  </div>
+
+  <div class="hero-bottom wrap wide">
+    <div class="reel-legend">
+      <span><i class="dot src"></i>Top: <strong>Hy-Nomas</strong> · drifts on return</span>
+      <span><i class="dot mem"></i>Bottom: <strong class="ours">Nostos</strong> · consistent revisit</span>
+    </div>
+    <div class="reel-controls">
+      <button class="reel-btn icon" id="reelPrev" type="button" aria-label="Previous">‹</button>
+      <button class="reel-btn icon" id="reelNext" type="button" aria-label="Next">›</button>
+      <button class="reel-btn" id="reelPause" type="button">Pause</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 1. Third-Person Interactive Game Worlds ============ -->
+<section class="section alt" id="third-person">
+  <div class="wrap wide">
+    <div class="sec-head">
+      <p class="kicker">Third-Person Game Worlds</p>
+      <h2>Look away or circle around—and come back to the same place</h2>
+      <p class="sec-sub">Steered segment by segment with <code>W</code> <code>A</code> <code>S</code> <code>D</code> and arrow keys.</p>
+    </div>
+
+    <div class="world-tabs" id="worldTabs" role="tablist" aria-label="Third-person game worlds"></div>
+
+    <div class="viewer">
+      <div class="viewer-head">
+        <div class="vh-text">
+          <h3 id="tpTitle">World</h3>
+          <p class="path-name" id="tpPath"></p>
+        </div>
+        <div class="vh-sketch">
+          <div class="sketch" id="tpSketch" aria-hidden="true"></div>
+          <p class="sketch-key"><span class="ln out"></span>out <span class="ln back"></span>return</p>
+        </div>
+      </div>
+      <div class="video-frame" id="tpFrame">
+        <video id="tpVideo" muted playsinline loop preload="none" aria-label="Hy-Nomas and Nostos comparison"></video>
+        <span class="vlabel vlabel-a">Hy-Nomas</span>
+        <span class="vlabel vlabel-b ours">Nostos</span>
+      </div>
+      <div class="controls">
+        <button type="button" class="play" id="tpPlay" aria-label="Pause">Pause</button>
+        <div class="keystrip" id="tpKeys" aria-label="Camera keys per segment"></div>
+      </div>
+      <p class="video-note">Same prompt, seed, and keys. Top-right inset on revisit: first-visit frame at the matched pose.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 2. Image Reference ============ -->
+<section class="section" id="image-ref">
+  <div class="wrap wide">
+    <div class="sec-head">
+      <p class="kicker">Image Reference</p>
+      <h2>Start from a single reference image and explore freely</h2>
+      <p class="sec-sub">Two worlds, each started from a single reference image and steered away and back along different camera paths with live keys.</p>
+    </div>
+
+    <div class="world-tabs" id="wrTabs" role="tablist" aria-label="Image-conditioned camera trajectories"></div>
+
+    <div class="viewer">
+      <div class="viewer-head">
+        <div class="vh-text">
+          <h3 id="wrTitle">Rider on a winged mount over a coastal bay</h3>
+          <p class="path-name" id="wrPath"></p>
+        </div>
+        <div class="vh-sketch">
+          <div class="sketch" id="wrSketch" aria-hidden="true"></div>
+          <p class="sketch-key"><span class="ln out"></span>out <span class="ln back"></span>return</p>
+        </div>
+      </div>
+      <div class="video-frame" id="wrFrame">
+        <video id="wrVideo" muted playsinline loop preload="none" aria-label="Hy-Nomas and Nostos from the same reference image"></video>
+        <span class="vlabel vlabel-a">Hy-Nomas</span>
+        <span class="vlabel vlabel-b ours">Nostos</span>
+      </div>
+      <div class="controls">
+        <button type="button" class="play" id="wrPlay" aria-label="Pause">Pause</button>
+        <div class="keystrip" id="wrKeys" aria-label="Camera keys per segment"></div>
+      </div>
+      <p class="video-note">Same reference image, prompt, seed, and camera keys.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. Live Foreground Subjects ============ -->
+<section class="section alt" id="actors">
+  <div class="wrap wide">
+    <div class="sec-head">
+      <p class="kicker">Dynamic Subjects</p>
+      <h2>Remember the place, not the past pose</h2>
+      <p class="sec-sub">Selective memory restores background geometry without copying moving characters or vehicles.</p>
+    </div>
+
+    <div class="world-tabs small" id="copyTabs" role="tablist" aria-label="Dynamic subject comparison worlds"></div>
+
+    <div class="viewer">
+      <div class="video-frame" id="copyFrame">
+        <video id="copyVideo" muted playsinline loop preload="none" aria-label="Unfiltered memory read next to Nostos"></video>
+        <span class="vlabel vlabel-a">w/o Staticness &amp; Null</span>
+        <span class="vlabel vlabel-b ours">Nostos</span>
+      </div>
+      <div class="controls">
+        <button type="button" class="play" id="copyPlay" aria-label="Pause">Pause</button>
+        <div class="keystrip" id="copyKeys" aria-label="Segments for dynamic subject comparison"></div>
+      </div>
+      <p class="video-note"><code>w/o Staticness &amp; Null</code> disables foreground filtering at inference.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. First-Person Worlds ============ -->
+<section class="section" id="first-person">
+  <div class="wrap wide">
+    <div class="sec-head">
+      <p class="kicker">First-Person Worlds</p>
+      <h2>Out-and-back trajectories and 360° loops</h2>
+      <p class="sec-sub">Synchronized rollouts alongside online streaming world models across alpine, street, indoor, and orbital scenes.</p>
+    </div>
+
+    <div class="world-tabs five" id="fpTabs" role="tablist" aria-label="First-person worlds"></div>
+
+    <div class="viewer">
+      <div class="viewer-head compact">
+        <h3 id="fpTitle">Mountain lake</h3>
+        <p class="path-name" id="fpPath"></p>
+      </div>
+      <div class="video-frame quad" id="fpFrame">
+        <video id="fpVideo" muted playsinline loop preload="none" aria-label="Synchronized comparison of online streaming world models"></video>
+        <span class="vlabel q-tl">Hy-Nomas</span>
+        <span class="vlabel q-tr">Matrix-Game 3.5</span>
+        <span class="vlabel q-bl">Memorizon</span>
+        <span class="vlabel q-br ours">Nostos</span>
+      </div>
+      <div class="controls">
+        <button type="button" class="play" id="fpPlay" aria-label="Pause">Pause</button>
+        <div class="keystrip" id="fpKeys" aria-label="First-person rollout segments"></div>
+      </div>
+      <p class="video-note" id="fpNote">Matched starting view and camera path; top-right inset on return shows frame 0.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. BibTeX ============ -->
+<section class="section alt" id="bibtex">
+  <div class="wrap">
+    <h2>BibTeX</h2>
+    <div class="bib">
+      <button type="button" class="copy" id="copyBib">Copy</button>
+<pre id="bibText">@article{huang2026nostos,
+  title   = {Nostos: Towards Place Permanence in
+             Interactive World Generation},
+  author  = {Huang, Guoxi},
+  journal = {arXiv preprint arXiv:2612.04759},
+  year    = {2026}
+}</pre>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap wide">Nostos · Aston University</div>
+</footer>
+
+<script src="app.js?v=20261204a" defer></script>
+</body>
+</html>
