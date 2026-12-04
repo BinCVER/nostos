@@ -33,12 +33,14 @@ and keeps the backbone weights, its lifelong KV cache and its text and camera in
 
 ## 🎥 Demo
 
-https://github.com/user-attachments/assets/fc51e28a-8963-464d-be52-e0b1048ed30d
+<p align="center">
+  <a href="https://bincver.github.io/nostos/assets/video/nostos_demo.mp4"><img src="assets/demo_poster.jpg" alt="Watch the Nostos demo video" width="800"></a>
+</p>
 
 Every clip comes from the paper's experiments: a text prompt or a single reference image starts the world, key presses
 steer the camera away and back, and the inset compares the returned view with the first one. The side-by-side chapter
-runs Hy-Nomas and Nostos with the same prompt, seed and key presses.
-[Watch the full-resolution video](https://bincver.github.io/nostos/assets/video/nostos_demo.mp4)
+runs Hy-Nomas and Nostos with the same prompt, seed and key presses (2.5 min, 1080p). More comparison videos are on the
+[project page](https://bincver.github.io/nostos).
 
 ## Overview
 
