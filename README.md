@@ -4,7 +4,7 @@
 
 <h1 align="center">Nostos: Towards Place Permanence in Interactive World Generation</h1>
 
-<p align="center">Guoxi Huang · Aston University</p>
+<p align="center"><a href="https://edhuang1.github.io/">Guoxi Huang</a></p>
 
 <p align="center">
   <a href="https://arxiv.org/abs/2612.04759"><img src="https://img.shields.io/badge/arXiv-2612.04759-b31b1b" alt="arXiv"></a>
