@@ -564,4 +564,20 @@
     }
     setTimeout(() => { copyBtn.textContent = 'Copy'; }, 1600);
   });
+
+  /* ---------------- Visitor counter (busuanzi, unique visitors) ---------------- */
+  // Calls the busuanzi JSONP endpoint directly; its async loader script can miss the DOM-ready event and leave "-".
+  const uv = $('#busuanzi_value_site_uv');
+  if (uv) {
+    const cb = `busuanziCallback_${Date.now()}`;
+    const s = document.createElement('script');
+    window[cb] = (data) => {
+      if (data && data.site_uv) uv.textContent = Number(data.site_uv).toLocaleString('en-GB');
+      delete window[cb];
+      s.remove();
+    };
+    s.src = `https://busuanzi.ibruce.info/busuanzi?jsonpCallback=${cb}`;
+    s.async = true;
+    document.body.appendChild(s);
+  }
 })();
