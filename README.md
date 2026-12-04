@@ -33,7 +33,7 @@ and keeps the backbone weights, its lifelong KV cache and its text and camera in
 
 ## 🎥 Demo
 
-DEMO_VIDEO_URL
+https://github.com/user-attachments/assets/fc51e28a-8963-464d-be52-e0b1048ed30d
 
 Every clip comes from the paper's experiments: a text prompt or a single reference image starts the world, key presses
 steer the camera away and back, and the inset compares the returned view with the first one. The side-by-side chapter
