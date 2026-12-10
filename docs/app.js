@@ -161,6 +161,16 @@
   }
 
   /* ---------------- 2. Current section in the top bar ---------------- */
+  // Windows app clip: plays only while it is on screen.
+  const playClip = $('#playClip');
+  if (playClip && !reduceMotion) {
+    let byScroll = false;
+    new IntersectionObserver(([en]) => {
+      if (en.isIntersecting) { if (playClip.paused && (byScroll || !playClip.played.length)) playClip.play().catch(() => {}); byScroll = false; }
+      else if (!playClip.paused) { byScroll = true; playClip.pause(); }
+    }, { threshold: 0.35 }).observe(playClip);
+  }
+
   const navLinks = $$('.nav a').map((a) => [a, $(a.getAttribute('href'))]);
   const markNav = () => {
     const line = window.innerHeight * 0.35;
