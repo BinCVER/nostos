@@ -333,7 +333,7 @@
         <aside class="panel">
           <div class="panel-head"><h3></h3><p class="metric"><strong></strong><span></span></p></div>
           <div class="p-path"><h4>Camera path</h4><div class="sketch"></div><div class="p-legend"></div></div>
-          <div class="p-controls"><div><h4>Camera keys</h4><div class="keys">${cluster(['W', 'A', 'S', 'D'])}${cluster(['Up', 'Left', 'Down', 'Right'])}</div></div><div><h4>View</h4><div class="p-view"></div></div></div>
+          <div class="p-controls"><div><h4>Camera keys</h4><div class="keys">${cluster(['W', 'A', 'S', 'D'])}${cluster(['Up', 'Left', 'Down', 'Right'])}</div></div><div><h4>View</h4><div class="p-view switch"></div></div></div>
         </aside>
       </div>`;
 
@@ -515,7 +515,6 @@
         cam = $('.cam', root);
       }
       const viewEl = $('.p-view', root);
-      viewEl.className = `p-view ${item.quad ? 'choices' : 'switch'}`;
       viewEl.innerHTML = viewsOf(item).map((v) => `<button type="button">${v.name}</button>`).join('');
       $$('button', viewEl).forEach((b, i) => b.addEventListener('click', () => setView(i)));
       load();
