@@ -18,7 +18,7 @@
     { id: 'space', title: 'Orbital space station', tag: 'First person · 360° turn' },
     { id: 'hiker', title: 'Hiker in an alpine village', tag: 'Orbit & back' },
     { id: 'astronaut', title: 'Astronaut at a Mars outpost', tag: 'Look away & back' },
-    { id: 'hatchback_ob', title: 'Hatchback at a roundabout', tag: 'Orbit & back' },
+    { id: 'hatchback', title: 'Hatchback at a roundabout', tag: '360° lap & second pass' },
     { id: 'snow', title: 'Snowy street', tag: 'First person' },
     { id: 'rider', title: 'Show jumper in an arena', tag: 'Orbit & back' },
   ];
