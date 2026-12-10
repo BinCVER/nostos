@@ -317,6 +317,7 @@
     : [{ name: 'Side by side' }, { name: 'Split', split: 0 }]);
 
   function mountViewer(root, groups) {
+    const note = $('.note', root);
     root.innerHTML = `
       ${groups.length > 1 ? `<div class="switch groups">${groups.map((g) => `<button type="button">${g.name}</button>`).join('')}</div>` : ''}
       <div class="viewer-grid">
@@ -335,6 +336,8 @@
           <div class="p-controls"><div><h4>Camera keys</h4><div class="keys">${cluster(['W', 'A', 'S', 'D'])}${cluster(['Up', 'Left', 'Down', 'Right'])}</div></div><div><h4>View</h4><div class="p-view"></div></div></div>
         </aside>
       </div>`;
+
+    $('.viewer-main', root).append(note);
 
     const stage = $('.stage', root);
     const video = $('.stage-src', root);
