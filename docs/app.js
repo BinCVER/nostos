@@ -33,10 +33,10 @@
     const col = (item, copy) => `
       <figure class="reel-col"${copy ? ' aria-hidden="true"' : ''}>
         <div class="reel-clip src"><span class="rtag">Baseline</span>
-          <video muted loop playsinline preload="none" data-src="assets/video/reel_${item.id}_hy.mp4"></video></div>
+          <video muted loop playsinline preload="none" poster="assets/img/reel/${item.id}.jpg" data-src="assets/video/reel_${item.id}_hy.mp4"></video></div>
         <div class="reel-clip mem"><span class="rtag mem">Nostos</span>
-          <video muted loop playsinline preload="none" data-src="assets/video/reel_${item.id}_ours.mp4"></video></div>
-        <figcaption class="reel-cap"><span>${item.title}</span><strong>${item.tag}</strong></figcaption>
+          <video muted loop playsinline preload="none" poster="assets/img/reel/${item.id}.jpg" data-src="assets/video/reel_${item.id}_ours.mp4"></video></div>
+        <figcaption class="reel-cap"><strong>${item.title}</strong><span>${item.tag}</span></figcaption>
       </figure>`;
     reelTrack.innerHTML = HERO_ITEMS.map((it) => col(it, false)).join('') + HERO_ITEMS.map((it) => col(it, true)).join('');
 
