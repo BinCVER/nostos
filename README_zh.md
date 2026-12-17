@@ -13,6 +13,7 @@
   <a href="https://huggingface.co/papers/2612.04759"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Paper-d4a72c" alt="Hugging Face paper page"></a>
   <a href="https://bincver.github.io/nostos"><img src="https://img.shields.io/badge/Project-Website-5aa02c" alt="Project page"></a>
   <a href="https://huggingface.co/laputazz/nostos"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Weights-ffc107" alt="Nostos reader weights"></a>
+  <a href="https://huggingface.co/spaces/hugging-apps/nostos"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-ZeroGPU%20Demo-ff9d00" alt="Hugging Face ZeroGPU demo"></a>
   <img src="https://img.shields.io/badge/Code-Coming%20soon-007ec6" alt="Code: coming soon">
   <a href="https://huggingface.co/datasets/laputazz/nostos-bench"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Benchmark-e8792e" alt="Nostos-Bench"></a>
   <a href="https://huggingface.co/datasets/laputazz/nostos-data"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Data-e8792e" alt="Training data"></a>
@@ -22,12 +23,13 @@ https://github.com/user-attachments/assets/be516081-8c7f-4dbe-9f04-27fb47f4808e
 
 *离开一个地方，四处探索，再回来时，它还在那里。每个世界都从一段文字或一张参考图开始，用按键实时操控；画面中的小图把返回时的视角与第一次到访时对比（时长 2 分 20 秒）。*
 
-## 在自己的电脑上玩
+## 在线试玩或在自己的电脑上玩
 
-**[下载 Nostos Windows 11 版（量化版本，v1.0）](https://github.com/BinCVER/nostos/releases/tag/v1.0-win11)**
+- **浏览器直接试玩（无需本地显卡）：** **[打开 Hugging Face ZeroGPU 在线体验版（832 × 480 量化预览）](https://huggingface.co/spaces/hugging-apps/nostos)**（由 Hugging Face 官方团队搭建）
+- **本地电脑运行：** **[下载 Nostos Windows 11 版（量化版本，v1.0）](https://github.com/BinCVER/nostos/releases/tag/v1.0-win11)**
 
 > [!IMPORTANT]
-> **这个软件是 Nostos 的量化版本，为了能在一张消费级显卡上运行。** 它的画质和对地点的记忆都不如论文和上方视频中的 Nostos。它使用 INT8 和 FP8 模型权重、较小的深度模型和较短的历史画面。下文的实验结果不是用这个软件测得的。
+> **在线 Space 和 Windows 11 软件都是为了能在一张显卡上运行而制作的量化版本。** 它们的画质和对地点的记忆都不如论文和上方视频中的 Nostos。两者均使用 INT8 和 FP8 模型权重（在线 Space 为基于论文复现的 832 × 480 版本；Windows 软件使用较小的深度模型和较短的历史画面）。下文的实验结果不是用它们测得的。
 
 <img src="assets/app_screens.jpg" alt="Windows 软件的四张截图：开始界面、选择世界、两个刚打开的世界" width="100%">
 
@@ -43,6 +45,7 @@ Nostos 建立在 [Hy-Nomas](https://github.com/Tencent-Hunyuan/Hy-Nomas) 之上�
 
 ## 更新
 
+- **2026-12-16** 由 Hugging Face 团队搭建的 [Hugging Face ZeroGPU 在线体验版](https://huggingface.co/spaces/hugging-apps/nostos)已上线，可在浏览器直接试玩（832 × 480 量化预览版）。
 - **2026-12-10** 可以试玩的 [Windows 11 软件](https://github.com/BinCVER/nostos/releases/tag/v1.0-win11)已发布。它是量化版本，质量低于论文中的模型。
 - **2026-12-10** 读出器权重（[laputazz/nostos](https://huggingface.co/laputazz/nostos)，987 万参数，`safetensors` 格式）已在 Hugging Face 公开。
 - **2026-12-04** 论文已发布在 [arXiv](https://arxiv.org/abs/2612.04759)。回访基准 [Nostos-Bench](https://huggingface.co/datasets/laputazz/nostos-bench)（提示词、镜头路径、随机种子、生成的视频和每次试验的得分）以及[训练数据](https://huggingface.co/datasets/laputazz/nostos-data)已在 Hugging Face 公开。

@@ -13,6 +13,7 @@
   <a href="https://huggingface.co/papers/2612.04759"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Paper-d4a72c" alt="Hugging Face paper page"></a>
   <a href="https://bincver.github.io/nostos"><img src="https://img.shields.io/badge/Project-Website-5aa02c" alt="Project page"></a>
   <a href="https://huggingface.co/laputazz/nostos"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Weights-ffc107" alt="Nostos reader weights"></a>
+  <a href="https://huggingface.co/spaces/hugging-apps/nostos"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-ZeroGPU%20Demo-ff9d00" alt="Hugging Face ZeroGPU demo"></a>
   <img src="https://img.shields.io/badge/Code-Coming%20soon-007ec6" alt="Code: coming soon">
   <a href="https://huggingface.co/datasets/laputazz/nostos-bench"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Benchmark-e8792e" alt="Nostos-Bench"></a>
   <a href="https://huggingface.co/datasets/laputazz/nostos-data"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Data-e8792e" alt="Training data"></a>
@@ -23,14 +24,16 @@ https://github.com/user-attachments/assets/be516081-8c7f-4dbe-9f04-27fb47f4808e
 *Leave a place, explore, and come back: the place is still there. Each world starts from a text prompt or a reference
 image and is steered live with key presses; the inset compares the returned view with the first visit (2 min 20 s).*
 
-## Play it on your own PC
+## Play it online or on your own PC
 
-**[Download Nostos for Windows 11 (quantized version, v1.0)](https://github.com/BinCVER/nostos/releases/tag/v1.0-win11)**
+- **In your browser (no local GPU needed):** **[Try Nostos on Hugging Face ZeroGPU (832 × 480 quantized preview)](https://huggingface.co/spaces/hugging-apps/nostos)** *(community Space built by the Hugging Face team)*
+- **On your own PC:** **[Download Nostos for Windows 11 (quantized version, v1.0)](https://github.com/BinCVER/nostos/releases/tag/v1.0-win11)**
 
 > [!IMPORTANT]
-> **This app is a quantized version of Nostos, made to fit one consumer GPU.** Its picture quality and its memory of
-> places are below the Nostos of the paper and the video above. It runs INT8 and FP8 model weights, a smaller depth
-> model and a shorter visual history. The results below were not measured with it.
+> **Both the online Space and the Windows 11 app are quantized versions of Nostos, made to fit one GPU.** Their picture
+> quality and their memory of places are below the Nostos of the paper and the video above. They run INT8 and FP8 model
+> weights (the online Space independently re-implements the front-end from the paper at 832 × 480; the Windows app uses
+> a smaller depth model and a shorter visual history). The results below were not measured with them.
 
 <img src="assets/app_screens.jpg" alt="Four screens of the Windows app: start, world chooser, and two opened worlds" width="100%">
 
@@ -57,6 +60,7 @@ turn).
 
 ## Updates
 
+- **2026-12-16** An online [Hugging Face ZeroGPU demo](https://huggingface.co/spaces/hugging-apps/nostos) built by the Hugging Face team is live in the browser (832 × 480 quantized preview).
 - **2026-12-10** A playable [Windows 11 app](https://github.com/BinCVER/nostos/releases/tag/v1.0-win11) is available. It is a
   quantized version with lower quality than the model in the paper.
 - **2026-12-10** Reader weights ([laputazz/nostos](https://huggingface.co/laputazz/nostos), 9.87M parameters, `safetensors`) are now publicly released on Hugging Face.

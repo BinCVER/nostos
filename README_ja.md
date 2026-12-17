@@ -13,6 +13,7 @@
   <a href="https://huggingface.co/papers/2612.04759"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Paper-d4a72c" alt="Hugging Face paper page"></a>
   <a href="https://bincver.github.io/nostos"><img src="https://img.shields.io/badge/Project-Website-5aa02c" alt="Project page"></a>
   <a href="https://huggingface.co/laputazz/nostos"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Weights-ffc107" alt="Nostos reader weights"></a>
+  <a href="https://huggingface.co/spaces/hugging-apps/nostos"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-ZeroGPU%20Demo-ff9d00" alt="Hugging Face ZeroGPU demo"></a>
   <img src="https://img.shields.io/badge/Code-Coming%20soon-007ec6" alt="Code: coming soon">
   <a href="https://huggingface.co/datasets/laputazz/nostos-bench"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Benchmark-e8792e" alt="Nostos-Bench"></a>
   <a href="https://huggingface.co/datasets/laputazz/nostos-data"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Data-e8792e" alt="Training data"></a>
@@ -22,12 +23,13 @@ https://github.com/user-attachments/assets/be516081-8c7f-4dbe-9f04-27fb47f4808e
 
 *ある場所を離れ、探索し、戻ってきても、その場所はそのまま残っています。各ワールドはテキストプロンプトまたは参照画像から始まり、キー入力でその場で操作します。小窓では、戻ったときの視点と最初に訪れたときの視点を比較しています（2 分 20 秒）。*
 
-## 自分の PC で遊ぶ
+## ブラウザまたは自分の PC で遊ぶ
 
-**[Windows 11 版 Nostos をダウンロード（量子化版、v1.0）](https://github.com/BinCVER/nostos/releases/tag/v1.0-win11)**
+- **ブラウザで試す（ローカル GPU 不要）：** **[Hugging Face ZeroGPU オンラインデモを開く（832 × 480 量子化プレビュー）](https://huggingface.co/spaces/hugging-apps/nostos)**（Hugging Face チームが構築したコミュニティ Space）
+- **自分の PC で動かす：** **[Windows 11 版 Nostos をダウンロード（量子化版、v1.0）](https://github.com/BinCVER/nostos/releases/tag/v1.0-win11)**
 
 > [!IMPORTANT]
-> **このアプリは、1 枚のコンシューマー向け GPU で動くようにした Nostos の量子化版です。** 画質と場所の記憶は、論文および上の動画の Nostos より劣ります。INT8 と FP8 のモデル重み、より小さな深度モデル、より短い視覚履歴を使用しています。下の評価結果は、このアプリで測定したものではありません。
+> **オンライン Space と Windows 11 アプリは、どちらも 1 枚の GPU で動くようにした Nostos の量子化版です。** 画質と場所の記憶は、論文および上の動画の Nostos より劣ります。どちらも INT8 と FP8 のモデル重みを使用しています（オンライン Space は論文に基づく 832 × 480 の再実装、Windows アプリはより小さな深度モデルとより短い視覚履歴を使用）。下の評価結果は、これらで測定したものではありません。
 
 <img src="assets/app_screens.jpg" alt="Windows アプリの 4 つの画面：開始画面、ワールド選択、開いた直後の 2 つのワールド" width="100%">
 
@@ -43,6 +45,7 @@ Nostos は [Hy-Nomas](https://github.com/Tencent-Hunyuan/Hy-Nomas) を基盤と�
 
 ## 更新情報
 
+- **2026-12-16** Hugging Face チームが構築した [Hugging Face ZeroGPU オンラインデモ](https://huggingface.co/spaces/hugging-apps/nostos)が公開され、ブラウザから試せるようになりました（832 × 480 量子化プレビュー）。
 - **2026-12-10** 実際に遊べる [Windows 11 アプリ](https://github.com/BinCVER/nostos/releases/tag/v1.0-win11)を公開しました。量子化版のため、論文のモデルより品質は低くなります。
 - **2026-12-10** リーダーの重み（[laputazz/nostos](https://huggingface.co/laputazz/nostos)、987 万パラメータ、`safetensors` 形式）を Hugging Face で公開しました。
 - **2026-12-04** 論文を [arXiv](https://arxiv.org/abs/2612.04759) で公開しました。再訪ベンチマーク [Nostos-Bench](https://huggingface.co/datasets/laputazz/nostos-bench)（プロンプト、カメラ経路、シード、生成動画、試行ごとのスコア）と[学習データ](https://huggingface.co/datasets/laputazz/nostos-data)を Hugging Face で公開しています。
